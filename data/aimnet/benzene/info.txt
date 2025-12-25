@@ -1,0 +1,31 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - Path: data/aimnet/processed
+  - Size: 57.96KB
+
+Attribute Information:
+  - coord           Type: torch.float32,  Shape: num_atoms x 3
+  - numbers         Type: torch.int8,     Shape: num_atoms
+  - charge          Type: torch.int8,     Shape: 1
+  - energy          Type: torch.float32,  Shape: 1
+  - dipole          Type: torch.float32,  Shape: 1 x 3
+  - quadrupole      Type: torch.float32,  Shape: 1 x 6
+  - fingerprint     Type: torch.int32,    Shape: 1 x 6
+  - smiles          Type: torch.int64,    Shape: 1
+
+Subset Settings:
+  - Maximum Molecules Per Section: 50
+
+Dataset Counts:
+  - Molecules: 154
+  - Atoms: 2,564
+
+Molecules Per Section:
+  - m-cresol:               3
+  - o-cresol:               1
+  - p-cresol:               50
+  - p-methylbenzyl alcohol: 50
+  - toluene:                50

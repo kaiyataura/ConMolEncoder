@@ -1,0 +1,79 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - Path: data/aimnet/processed
+  - Size: 3.68MB
+
+Attribute Information:
+  - coord           Type: torch.float32,  Shape: num_atoms x 3
+  - numbers         Type: torch.int8,     Shape: num_atoms
+  - charge          Type: torch.int8,     Shape: 1
+  - energy          Type: torch.float32,  Shape: 1
+  - dipole          Type: torch.float32,  Shape: 1 x 3
+  - quadrupole      Type: torch.float32,  Shape: 1 x 6
+  - fingerprint     Type: torch.int32,    Shape: 1 x 6
+  - smiles          Type: torch.int64,    Shape: 1
+
+Subset Settings:
+  - Minimum Molecules Per Section: 20
+  - Dataset Scale: 0.0005
+
+Dataset Counts:
+  - Molecules: 9,909
+  - Atoms: 230,548
+
+Molecules Per Section:
+  - 005: 35
+  - 006: 61
+  - 007: 93
+  - 008: 136
+  - 009: 179
+  - 010: 238
+  - 011: 281
+  - 012: 338
+  - 013: 371
+  - 014: 418
+  - 015: 430
+  - 016: 454
+  - 017: 448
+  - 018: 435
+  - 019: 410
+  - 020: 404
+  - 021: 374
+  - 022: 373
+  - 023: 347
+  - 024: 328
+  - 025: 297
+  - 026: 225
+  - 027: 215
+  - 028: 226
+  - 029: 207
+  - 030: 219
+  - 031: 197
+  - 032: 200
+  - 033: 183
+  - 034: 185
+  - 035: 161
+  - 036: 161
+  - 037: 137
+  - 038: 141
+  - 039: 121
+  - 040: 113
+  - 041: 92
+  - 042: 94
+  - 043: 72
+  - 044: 71
+  - 045: 59
+  - 046: 55
+  - 047: 47
+  - 048: 47
+  - 049: 38
+  - 050: 39
+  - 051: 31
+  - 052: 31
+  - 053: 26
+  - 054: 25
+  - 055: 21
+  - 056: 20

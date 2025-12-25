@@ -1,0 +1,54 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - Path: data/qm9/processed
+  - Size: 53.58MB
+
+Attribute Information:
+  - coord                Type: torch.float32,  Shape: num_atoms x 3
+  - numbers              Type: torch.int64,    Shape: num_atoms
+  - gap                  Type: torch.float32,  Shape: 1
+  - zpve                 Type: torch.float32,  Shape: 1
+  - energy               Type: torch.float32,  Shape: 1
+  - enthalpy             Type: torch.float32,  Shape: 1
+  - free_energy          Type: torch.float32,  Shape: 1
+  - heat_cap             Type: torch.float32,  Shape: 1
+  - atom_energy          Type: torch.float32,  Shape: 1
+  - atom_enthalpy        Type: torch.float32,  Shape: 1
+  - atom_free_energy     Type: torch.float32,  Shape: 1
+  - fingerprint          Type: torch.int32,    Shape: 1 x 6
+  - smiles               Type: torch.int64,    Shape: 1
+
+Dataset Counts:
+  - Molecules: 130,831
+  - Atoms: 2,359,210
+
+Molecules Per Section:
+  - 003: 2
+  - 004: 4
+  - 005: 5
+  - 006: 12
+  - 007: 20
+  - 008: 65
+  - 009: 172
+  - 010: 483
+  - 011: 1,053
+  - 012: 2,189
+  - 013: 4,027
+  - 014: 6,758
+  - 015: 10,216
+  - 016: 13,824
+  - 017: 16,969
+  - 018: 17,442
+  - 019: 18,146
+  - 020: 12,403
+  - 021: 13,166
+  - 022: 4,428
+  - 023: 6,362
+  - 024: 712
+  - 025: 1,923
+  - 026: 59
+  - 027: 356
+  - 029: 35

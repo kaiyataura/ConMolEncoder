@@ -1,0 +1,90 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - Path: data/aimnet/processed
+  - Size: 458.86KB
+
+Attribute Information:
+  - coord           Type: torch.float32,  Shape: num_atoms x 3
+  - numbers         Type: torch.int8,     Shape: num_atoms
+  - charge          Type: torch.int8,     Shape: 1
+  - energy          Type: torch.float32,  Shape: 1
+  - dipole          Type: torch.float32,  Shape: 1 x 3
+  - quadrupole      Type: torch.float32,  Shape: 1 x 6
+  - fingerprint     Type: torch.int32,    Shape: 1 x 6
+  - smiles          Type: torch.int64,    Shape: 1
+
+Subset Settings:
+  - Maximum Molecules Per Section: 50
+
+Dataset Counts:
+  - Molecules: 1,332
+  - Atoms: 14,344
+
+Molecules Per Section:
+  - 1,1-dibromoethane:  2
+  - 1,2-dibromobenzene: 1
+  - 1,2-dibromoethane:  9
+  - 1,3-dibromobenzene: 1
+  - 1,4-dibromobenzene: 3
+  - 1-butanol:          23
+  - 1-butene:           16
+  - 1-propanol:         50
+  - 2-methylfuran:      5
+  - 2-methylpyridine:   5
+  - 2-propanol:         29
+  - 3-methylfuran:      1
+  - 3-methylpyridine:   11
+  - 4-methylpyridine:   25
+  - acetaldehyde:       41
+  - acetamide:          50
+  - acetic acid:        13
+  - acetone:            9
+  - acetyl chloride:    1
+  - aniline:            11
+  - benzaldehyde:       2
+  - benzene:            9
+  - benzoic acid:       6
+  - benzoyl chloride:   11
+  - bromobenzene:       1
+  - bromoethane:        1
+  - bromomethane:       5
+  - butane:             50
+  - butanoic acid:      50
+  - butanone:           27
+  - chlorobenzene:      5
+  - chloroethane:       3
+  - chloromethane:      7
+  - cyclohexane:        3
+  - cyclohexanone:      15
+  - cyclopentane:       4
+  - cyclopentanone:     4
+  - diethyl ether:      44
+  - dimethyl ether:     15
+  - dimethylamine:      36
+  - ethane:             50
+  - ethanol:            50
+  - ethyl acetate:      50
+  - ethylamine:         50
+  - ethyne:             20
+  - formaldehyde:       11
+  - formamide:          43
+  - furan:              3
+  - isobutane:          50
+  - methane:            50
+  - methanol:           50
+  - methyl acetate:     34
+  - methylamine:        50
+  - phenol:             23
+  - propane:            50
+  - propanoic acid:     21
+  - propene:            11
+  - pyridine:           9
+  - styrene:            1
+  - thiophenol:         5
+  - toluene:            50
+  - urea:               32
+  - vinyl acetate:      13
+  - xylene:             2

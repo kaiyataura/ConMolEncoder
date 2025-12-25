@@ -1,0 +1,33 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - Path: data/aimnet/processed
+  - Size: 62.71KB
+
+Attribute Information:
+  - coord           Type: torch.float32,  Shape: num_atoms x 3
+  - numbers         Type: torch.int8,     Shape: num_atoms
+  - charge          Type: torch.int8,     Shape: 1
+  - energy          Type: torch.float32,  Shape: 1
+  - dipole          Type: torch.float32,  Shape: 1 x 3
+  - quadrupole      Type: torch.float32,  Shape: 1 x 6
+  - fingerprint     Type: torch.int32,    Shape: 1 x 6
+  - smiles          Type: torch.int64,    Shape: 1
+
+Subset Settings:
+  - Maximum Molecules Per Section: 50
+
+Dataset Counts:
+  - Molecules: 216
+  - Atoms: 2,223
+
+Molecules Per Section:
+  - butane:  50
+  - ethane:  50
+  - heptane: 6
+  - hexane:  5
+  - methane: 50
+  - pentane: 5
+  - propane: 50

@@ -1,0 +1,45 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - data/qm9/processed
+
+Label Information:
+  - Label Size: 1
+  - energy     Size: 1, Index: 0
+
+Feature Information:
+  - x          Shape: num_atoms x 256
+
+Dataset Counts:
+  - Number of Molecules: 130,831
+  - Number of Atoms: 2,359,210
+
+Group Counts:
+  - 3 Atoms:  2
+  - 4 Atoms:  4
+  - 5 Atoms:  5
+  - 6 Atoms:  12
+  - 7 Atoms:  20
+  - 8 Atoms:  65
+  - 9 Atoms:  172
+  - 10 Atoms: 483
+  - 11 Atoms: 1,053
+  - 12 Atoms: 2,189
+  - 13 Atoms: 4,027
+  - 14 Atoms: 6,758
+  - 15 Atoms: 10,216
+  - 16 Atoms: 13,824
+  - 17 Atoms: 16,969
+  - 18 Atoms: 17,442
+  - 19 Atoms: 18,146
+  - 20 Atoms: 12,403
+  - 21 Atoms: 13,166
+  - 22 Atoms: 4,428
+  - 23 Atoms: 6,362
+  - 24 Atoms: 712
+  - 25 Atoms: 1,923
+  - 26 Atoms: 59
+  - 27 Atoms: 356
+  - 29 Atoms: 35

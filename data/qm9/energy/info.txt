@@ -1,0 +1,44 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - Path: data/qm9/processed
+  - Size: 45.54MB
+
+Attribute Information:
+  - coord       Type: torch.float32,  Shape: num_atoms x 3
+  - numbers     Type: torch.int64,    Shape: num_atoms
+  - energy      Type: torch.float32,  Shape: 1
+
+Dataset Counts:
+  - Molecules: 130,831
+  - Atoms: 2,359,210
+
+Molecules Per Section:
+  - 003: 2
+  - 004: 4
+  - 005: 5
+  - 006: 12
+  - 007: 20
+  - 008: 65
+  - 009: 172
+  - 010: 483
+  - 011: 1,053
+  - 012: 2,189
+  - 013: 4,027
+  - 014: 6,758
+  - 015: 10,216
+  - 016: 13,824
+  - 017: 16,969
+  - 018: 17,442
+  - 019: 18,146
+  - 020: 12,403
+  - 021: 13,166
+  - 022: 4,428
+  - 023: 6,362
+  - 024: 712
+  - 025: 1,923
+  - 026: 59
+  - 027: 356
+  - 029: 35

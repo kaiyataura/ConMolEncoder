@@ -1,0 +1,28 @@
+=======================
+  Dataset Information
+=======================
+
+Processed Data Directory:
+  - Path: data/qm9/processed
+  - Size: 14.53KB
+
+Attribute Information:
+  - coord       Type: torch.float32,  Shape: num_atoms x 3
+  - numbers     Type: torch.int64,    Shape: num_atoms
+  - smiles      Type: torch.int64,    Shape: 1
+
+Subset Settings:
+  - Maximum Molecules Per Section: 50
+
+Dataset Counts:
+  - Molecules: 7
+  - Atoms: 120
+
+Molecules Per Section:
+  - m-cresol:               1
+  - m-methylbenzyl alcohol: 1
+  - o-cresol:               1
+  - o-methylbenzyl alcohol: 1
+  - p-cresol:               1
+  - p-methylbenzyl alcohol: 1
+  - toluene:                1
